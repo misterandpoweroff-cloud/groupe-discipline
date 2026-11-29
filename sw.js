@@ -1,5 +1,5 @@
 /* GROUPE DISCIPLINE : service worker (installation sur l'écran d'accueil + notifications) */
-const VERSION = "gd-1";
+const VERSION = "gd-2";
 const COQUILLE = ["./", "./index.html", "./style.css", "./app.js", "./config.js", "./manifest.webmanifest", "./icone-192.png"];
 
 self.addEventListener("install", (e) => {
